@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Znaki drogowe</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#c8ced6;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+display:flex;
+gap:120px;
+align-items:flex-end;
+}
+
+/* ===== wspólne ===== */
+
+.sign{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.sign-post{
+width:40px;
+height:180px;
+background:#6b7280;
+border-left:4px solid #374151;
+border-right:4px solid #374151;
+border-bottom:4px solid #111827;
+border-radius:0 0 12px 12px;
+}
+
+.label{
+margin-top:20px;
+font-size:30px;
+font-weight:bold;
+background:#1f2937;
+color:white;
+padding:6px 20px;
+border-radius:30px;
+}
+
+/* ================= */
+/* ZAKAZ WJAZDU */
+/* ================= */
+
+.no-entry{
+width:220px;
+height:220px;
+background:#c00000;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.no-entry-bar{
+width:140px;
+height:40px;
+background:white;
+}
+
+/* ================= */
+/* OGRANICZENIE 30 */
+/* ================= */
+
+.speed{
+width:220px;
+height:220px;
+background:white;
+border-radius:50%;
+border:20px solid red;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.speed-text{
+font-size:90px;
+font-weight:900;
+color:black;
+}
+
+/* ================= */
+/* PARKING */
+/* ================= */
+
+.parking{
+width:220px;
+height:220px;
+background:#1e40af;
+border:15px solid white;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.parking-text{
+font-size:140px;
+font-weight:900;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- ZAKAZ WJAZDU -->
+<div class="sign">
+<div class="no-entry">
+<div class="no-entry-bar"></div>
+</div>
+<div class="sign-post"></div>
+<div class="label">ZAKAZ WJAZDU</div>
+</div>
+
+<!-- OGRANICZENIE 30 -->
+<div class="sign">
+<div class="speed">
+<div class="speed-text">30</div>
+</div>
+<div class="sign-post"></div>
+<div class="label">OGRANICZENIE 30</div>
+</div>
+
+<!-- PARKING -->
+<div class="sign">
+<div class="parking">
+<div class="parking-text">P</div>
+</div>
+<div class="sign-post"></div>
+<div class="label">PARKING</div>
+</div>
+
+</div>
+
+</body>
+</html>
